@@ -1,7 +1,7 @@
 {
   "project": "Opening Night: what predicts a box office opening now?",
   "author": "Eitan Meiler",
-  "updated_utc": "2026-12-01T14:00:21Z",
+  "updated_utc": "2026-12-01T16:43:17Z",
   "how_to_read": {
     "ours": "Model forecast of the US opening weekend (Fri-Sun incl. previews), locked in before release. The 80% range should contain about 8 of every 10 actual openings.",
     "hollywood": "Boxoffice Pro's last published pre-release forecast range; its midpoint is used for scoring.",
@@ -20,8 +20,8 @@
   "summary": {
     "films_graded": 11,
     "films_graded_final": 11,
-    "our_median_miss_pct": 16.8,
-    "hollywood_median_miss_pct": 24.6,
+    "our_median_miss_pct": 14.8,
+    "hollywood_median_miss_pct": 26.8,
     "in_our_80pct_range": 8,
     "head_to_head": {
       "ours": 6,
@@ -32,10 +32,10 @@
       "since": "2026-11-11",
       "films": 6,
       "median_miss_pct": {
-        "v1": 20.1,
-        "v2": 20.1,
-        "combined": 28.4,
-        "hollywood": 29.9
+        "v1": 18.4,
+        "v2": 18.4,
+        "combined": 28.2,
+        "hollywood": 31.0
       },
       "note": "Pre-registered 2026-11-08 (HYPOTHESES.md Amendment 7). Films before this date show v2/Combined as 'retro' only."
     },
@@ -43,10 +43,10 @@
       "since": "2026-11-25",
       "films": 2,
       "median_miss_pct": {
-        "v1": 10.8,
-        "v3": 10.8,
-        "combined": 16.8,
-        "hollywood": 37.3
+        "v1": 9.4,
+        "v3": 9.4,
+        "combined": 18.0,
+        "hollywood": 38.2
       },
       "big_films_note": "Backtest 2017-2025: v1 under-forecast 40 of 42 openings above $100M (median x1.76); v3 36 of 42 (x1.62).",
       "note": "Pre-registered 2026-11-23 (HYPOTHESES.md Amendment 9). Films before Nov 25 show v3 as 'retro' only."
@@ -56,7 +56,7 @@
       "clean": {
         "films": 3,
         "equal_width_hits": {
-          "ours": 1,
+          "ours": 2,
           "hollywood": 1
         },
         "closer": {
@@ -64,11 +64,11 @@
           "hollywood": 1
         },
         "median_miss_pct": {
-          "ours": 16.8,
-          "hollywood": 24.6,
-          "combined": 27.5
+          "ours": 13.3,
+          "hollywood": 26.8,
+          "combined": 27.1
         },
-        "gap_ratio": 0.68,
+        "gap_ratio": 0.5,
         "combined_beats_hollywood": false
       },
       "retro": {
@@ -890,24 +890,24 @@
         "basis": "locked"
       },
       "actual": {
-        "m": 26.4,
-        "theaters": null,
-        "status": "sunday_estimate",
-        "source": "AP via US News (Fri-Sun of Wed opener; 5-day 39.5)",
-        "url": "https://www.usnews.com/news/us/articles/2026-11-29/the-hunger-games-dominates-thanksgiving-box-office-while-disneys-hexed-starts-slow",
-        "as_of": "2026-11-29"
+        "m": 25.611,
+        "theaters": 3382,
+        "status": "bom_actual",
+        "source": "Box Office Mojo (actuals; Fri-Sun of Wed opener, 5-day 38.653)",
+        "url": "https://www.boxofficemojo.com/weekend/2026W48/",
+        "as_of": "2026-12-01"
       },
       "grade": {
-        "our_miss_pct": 16.8,
-        "hollywood_miss_pct": 24.6,
+        "our_miss_pct": 13.3,
+        "hollywood_miss_pct": 26.8,
         "in_our_range": true,
         "in_hollywood_range": false,
-        "in_our_matched_range": false,
+        "in_our_matched_range": true,
         "closer": "ours",
         "provisional": false,
-        "v2_miss_pct": 16.8,
-        "combined_miss_pct": 6.0,
-        "v3_miss_pct": 16.8
+        "v2_miss_pct": 13.3,
+        "combined_miss_pct": 8.9,
+        "v3_miss_pct": 13.3
       },
       "status": "graded",
       "side_case": false
@@ -960,24 +960,24 @@
         "basis": "locked"
       },
       "actual": {
-        "m": 20.0,
-        "theaters": null,
-        "status": "sunday_estimate",
-        "source": "AP via US News (Fri-Sun of Wed opener; 5-day 32)",
-        "url": "https://www.usnews.com/news/us/articles/2026-11-29/the-hunger-games-dominates-thanksgiving-box-office-while-disneys-hexed-starts-slow",
-        "as_of": "2026-11-29"
+        "m": 20.126,
+        "theaters": 3725,
+        "status": "bom_actual",
+        "source": "Box Office Mojo (actuals; Fri-Sun of Wed opener, 5-day 32.011)",
+        "url": "https://www.boxofficemojo.com/weekend/2026W48/",
+        "as_of": "2026-12-01"
       },
       "grade": {
-        "our_miss_pct": 4.7,
-        "hollywood_miss_pct": 50.0,
+        "our_miss_pct": 5.4,
+        "hollywood_miss_pct": 49.7,
         "in_our_range": true,
         "in_hollywood_range": false,
         "in_our_matched_range": true,
         "closer": "ours",
         "provisional": false,
-        "v2_miss_pct": 4.7,
-        "combined_miss_pct": 27.5,
-        "v3_miss_pct": 4.7
+        "v2_miss_pct": 5.4,
+        "combined_miss_pct": 27.1,
+        "v3_miss_pct": 5.4
       },
       "status": "graded",
       "side_case": false
