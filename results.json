@@ -1,7 +1,7 @@
 {
   "project": "Opening Night: what predicts a box office opening now?",
   "author": "Eitan Meiler",
-  "updated_utc": "2026-12-01T04:18:41Z",
+  "updated_utc": "2026-12-01T04:22:05Z",
   "how_to_read": {
     "ours": "Model forecast of the US opening weekend (Fri-Sun incl. previews), locked in before release. The 80% range should contain about 8 of every 10 actual openings.",
     "hollywood": "Boxoffice Pro's last published pre-release forecast range; its midpoint is used for scoring.",
@@ -142,7 +142,8 @@
         "n": 10,
         "date": "2026-11-25",
         "title": "Google Trends test for big films",
-        "status": "failed its pre-registered test (2026-11-30); not used"
+        "status": "failed its pre-registered test (2026-11-30); not used",
+        "note": "Google search interest did not close the big-film gap (×1.76 → ×1.73) and raised the typical miss from 33.4% to 34.6%."
       },
       {
         "n": 11,
