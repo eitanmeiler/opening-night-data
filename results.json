@@ -1,7 +1,7 @@
 {
   "project": "Opening Night: what predicts a box office opening now?",
   "author": "Eitan Meiler",
-  "updated_utc": "2026-11-30T23:03:35Z",
+  "updated_utc": "2026-12-01T04:11:15Z",
   "how_to_read": {
     "ours": "Model forecast of the US opening weekend (Fri-Sun incl. previews), locked in before release. The 80% range should contain about 8 of every 10 actual openings.",
     "hollywood": "Boxoffice Pro's last published pre-release forecast range; its midpoint is used for scoring.",
@@ -10,6 +10,8 @@
     "provisional": "Graded on a Saturday projection; updated when Sunday estimates or final numbers arrive.",
     "v2": "v1 x 1.37 for non-English films opening in 2,000+ theaters (a blind spot found in the backtest); otherwise equal to v1.",
     "v3": "v1 stretched upward above $25M (x1.07 at $44M, x1.19 at $100M; unchanged below $25M), because the model under-forecasts big openings.",
+    "market": "Polymarket's opening-weekend bracket prices, read before release; implied_mid_m is the market's median. Read-only: this study never trades.",
+    "rps": "Ranked probability score over the brackets: how much probability a forecast put near the actual result. Lower is better.",
     "combined": "Geometric mean of our v1 forecast and Hollywood's midpoint; tests whether the two carry different information.",
     "matched": "Our forecast given Hollywood's range width (same high/low ratio), so 'inside the range' compares aim, not width.",
     "gap_ratio": "Our median miss divided by Hollywood's: how far free public data is from paid tracking (1.0 = level).",
@@ -88,7 +90,69 @@
         "combined_beats_hollywood": false
       },
       "note": "Pre-registered 2026-11-17 (HYPOTHESES.md Amendment 8). Equal-width test: our forecast given Hollywood's range width. Films before Nov 18 are retro, outside the clean totals."
-    }
+    },
+    "amendment11": {
+      "since": "2026-12-04",
+      "live": {
+        "films_scored": 0,
+        "mean_rps": {
+          "ours": null,
+          "v3": null,
+          "market": null
+        },
+        "paper_positions": 0,
+        "paper_pnl": 0
+      },
+      "retro": {
+        "films_scored": 6,
+        "mean_rps": {
+          "ours": 0.242,
+          "v3": 0.234,
+          "market": 0.104
+        },
+        "paper_positions": 15,
+        "paper_pnl": 608.58
+      },
+      "note": "Pre-registered 2026-11-30. Polymarket opening-weekend brackets snapshotted before release. RPS = ranked probability score (lower is better). Paper ledger: fixed rule, notional $100 positions, never real money; no edge is claimed below 30 positions. Retro = this season's earlier films, illustration only."
+    },
+    "amendments": [
+      {
+        "n": 7,
+        "date": "2026-11-08",
+        "title": "Non-English event films (v2) and a Combined forecast with Hollywood",
+        "status": "live"
+      },
+      {
+        "n": 8,
+        "date": "2026-11-17",
+        "title": "A fair scorecard: equal-width ranges",
+        "status": "live"
+      },
+      {
+        "n": 9,
+        "date": "2026-11-23",
+        "title": "Big-film correction (v3)",
+        "status": "live"
+      },
+      {
+        "n": 10,
+        "date": "2026-11-25",
+        "title": "Google Trends test for big films",
+        "status": "backtest running"
+      },
+      {
+        "n": 11,
+        "date": "2026-11-30",
+        "title": "Prediction markets as a third benchmark, probability scoring, paper ledger",
+        "status": "live from Dec 4"
+      },
+      {
+        "n": 12,
+        "date": "2026-11-30",
+        "title": "Evaluation and reporting standards from the 2025-26 literature",
+        "status": "adopted; measurements pending"
+      }
+    ]
   },
   "films": [
     {
@@ -942,6 +1006,44 @@
         "low_m": 4.0,
         "high_m": 24.1,
         "model": "catboost_att"
+      },
+      "market": {
+        "available": true,
+        "source": "Polymarket",
+        "snapshot_utc": "20261201T024208Z",
+        "volume": 4201,
+        "implied_mid_m": 11.0,
+        "brackets": [
+          {
+            "label": "<6m",
+            "p": 0.025
+          },
+          {
+            "label": "6m-8m",
+            "p": 0.086
+          },
+          {
+            "label": "8m-10m",
+            "p": 0.21
+          },
+          {
+            "label": "10m-12m",
+            "p": 0.339
+          },
+          {
+            "label": "12m-14m",
+            "p": 0.186
+          },
+          {
+            "label": "14m-16m",
+            "p": 0.048
+          },
+          {
+            "label": "16m+",
+            "p": 0.105
+          }
+        ],
+        "tradable_for_ledger": false
       }
     }
   ]
