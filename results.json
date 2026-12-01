@@ -1,7 +1,7 @@
 {
   "project": "Opening Night: what predicts a box office opening now?",
   "author": "Eitan Meiler",
-  "updated_utc": "2026-12-01T04:11:15Z",
+  "updated_utc": "2026-12-01T04:18:13Z",
   "how_to_read": {
     "ours": "Model forecast of the US opening weekend (Fri-Sun incl. previews), locked in before release. The 80% range should contain about 8 of every 10 actual openings.",
     "hollywood": "Boxoffice Pro's last published pre-release forecast range; its midpoint is used for scoring.",
@@ -138,7 +138,7 @@
         "n": 10,
         "date": "2026-11-25",
         "title": "Google Trends test for big films",
-        "status": "backtest running"
+        "status": "failed its pre-registered test (2026-11-30); not used"
       },
       {
         "n": 11,
