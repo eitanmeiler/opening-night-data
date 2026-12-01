@@ -1,7 +1,7 @@
 {
   "project": "Opening Night: what predicts a box office opening now?",
   "author": "Eitan Meiler",
-  "updated_utc": "2026-12-01T04:22:05Z",
+  "updated_utc": "2026-12-01T14:00:21Z",
   "how_to_read": {
     "ours": "Model forecast of the US opening weekend (Fri-Sun incl. previews), locked in before release. The 80% range should contain about 8 of every 10 actual openings.",
     "hollywood": "Boxoffice Pro's last published pre-release forecast range; its midpoint is used for scoring.",
@@ -120,24 +120,6 @@
       "note": "Pre-registered 2026-11-30. Polymarket opening-weekend brackets snapshotted before release. RPS = ranked probability score (lower is better). Paper ledger: fixed rule, notional $100 positions, never real money; no edge is claimed below 30 positions. Retro = this season's earlier films, illustration only."
     },
     "amendments": [
-      {
-        "n": 7,
-        "date": "2026-11-08",
-        "title": "Non-English event films (v2) and a Combined forecast with Hollywood",
-        "status": "live"
-      },
-      {
-        "n": 8,
-        "date": "2026-11-17",
-        "title": "A fair scorecard: equal-width ranges",
-        "status": "live"
-      },
-      {
-        "n": 9,
-        "date": "2026-11-23",
-        "title": "Big-film correction (v3)",
-        "status": "live"
-      },
       {
         "n": 10,
         "date": "2026-11-25",
