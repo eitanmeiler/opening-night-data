@@ -1,7 +1,7 @@
 {
   "project": "Opening Night: what predicts a box office opening now?",
   "author": "Eitan Meiler",
-  "updated_utc": "2026-12-01T16:43:17Z",
+  "updated_utc": "2026-12-03T17:21:45Z",
   "how_to_read": {
     "ours": "Model forecast of the US opening weekend (Fri-Sun incl. previews), locked in before release. The 80% range should contain about 8 of every 10 actual openings.",
     "hollywood": "Boxoffice Pro's last published pre-release forecast range; its midpoint is used for scoring.",
@@ -985,52 +985,89 @@
     {
       "title": "Violent Night 2",
       "release_date": "2026-12-04",
-      "checkpoint": "T-28",
-      "kind": "draft",
-      "status": "upcoming",
+      "checkpoint": "T-7",
+      "locked_at_utc": "2026-12-03T17:21:15Z",
+      "kind": "locked",
+      "git_commit": "3f4ab5b",
       "ours": {
-        "forecast_m": 10.3,
-        "low_m": 4.0,
-        "high_m": 24.1,
-        "model": "catboost_att"
+        "forecast_m": 10.5,
+        "low_m": 6.0,
+        "high_m": 23.8,
+        "model": "catboost_att",
+        "matched": {
+          "low_m": 8.6,
+          "high_m": 12.9,
+          "width_ratio": 1.5
+        },
+        "days_before": 1
       },
+      "hollywood": {
+        "source": "Boxoffice Pro",
+        "published": "2026-11",
+        "low_m": 8.0,
+        "high_m": 12.0,
+        "mid_m": 10.0,
+        "url": "https://www.boxofficepro.com/long-range-forecast-will-moviegoers-say-ho-ho-ho-or-no-no-no-to-violent-night-2/",
+        "note": "Long-range forecast (no weekend forecast found); date approx; recorded pre-release 2026-12-03 via search snippet (page 403 to fetch). Variety 2026-12-02: $10-12M at 3,000 theaters",
+        "days_before": null
+      },
+      "v2": {
+        "forecast_m": 10.5,
+        "low_m": 6.0,
+        "high_m": 23.8,
+        "adjusted": false,
+        "basis": "locked"
+      },
+      "v3": {
+        "forecast_m": 10.5,
+        "low_m": 6.0,
+        "high_m": 23.8,
+        "factor": 1.0,
+        "basis": "locked"
+      },
+      "combined": {
+        "forecast_m": 10.2,
+        "basis": "locked"
+      },
+      "status": "awaiting_results",
+      "side_case": false,
       "market": {
         "available": true,
         "source": "Polymarket",
-        "snapshot_utc": "20261201T024208Z",
-        "volume": 4201,
-        "implied_mid_m": 11.0,
+        "snapshot_utc": "20261203T172042Z",
+        "volume": 22379,
+        "implied_mid_m": 9.1,
         "brackets": [
           {
             "label": "<6m",
-            "p": 0.025
+            "p": 0.014
           },
           {
             "label": "6m-8m",
-            "p": 0.086
+            "p": 0.201
           },
           {
             "label": "8m-10m",
-            "p": 0.21
+            "p": 0.514
           },
           {
             "label": "10m-12m",
-            "p": 0.339
+            "p": 0.196
           },
           {
             "label": "12m-14m",
-            "p": 0.186
+            "p": 0.047
           },
           {
             "label": "14m-16m",
-            "p": 0.048
+            "p": 0.025
           },
           {
             "label": "16m+",
-            "p": 0.105
+            "p": 0.003
           }
         ],
-        "tradable_for_ledger": false
+        "tradable_for_ledger": true
       }
     }
   ]
