@@ -1,7 +1,7 @@
 {
   "project": "Opening Night: what predicts a box office opening now?",
   "author": "Eitan Meiler",
-  "updated_utc": "2026-12-03T17:21:45Z",
+  "updated_utc": "2026-12-07T15:10:22Z",
   "how_to_read": {
     "ours": "Model forecast of the US opening weekend (Fri-Sun incl. previews), locked in before release. The 80% range should contain about 8 of every 10 actual openings.",
     "hollywood": "Boxoffice Pro's last published pre-release forecast range; its midpoint is used for scoring.",
@@ -18,35 +18,35 @@
     "retro": "Computed after release for illustration; not part of the Amendment 7 test, which starts with the Nov 11 openings."
   },
   "summary": {
-    "films_graded": 11,
-    "films_graded_final": 11,
-    "our_median_miss_pct": 14.8,
-    "hollywood_median_miss_pct": 26.8,
-    "in_our_80pct_range": 8,
+    "films_graded": 12,
+    "films_graded_final": 12,
+    "our_median_miss_pct": 19.1,
+    "hollywood_median_miss_pct": 25.9,
+    "in_our_80pct_range": 9,
     "head_to_head": {
       "ours": 6,
-      "hollywood": 5,
+      "hollywood": 6,
       "tie": 0
     },
     "amendment7": {
       "since": "2026-11-11",
-      "films": 6,
+      "films": 7,
       "median_miss_pct": {
-        "v1": 18.4,
-        "v2": 18.4,
-        "combined": 28.2,
-        "hollywood": 31.0
+        "v1": 23.5,
+        "v2": 23.5,
+        "combined": 27.1,
+        "hollywood": 26.8
       },
       "note": "Pre-registered 2026-11-08 (HYPOTHESES.md Amendment 7). Films before this date show v2/Combined as 'retro' only."
     },
     "amendment9": {
       "since": "2026-11-25",
-      "films": 2,
+      "films": 3,
       "median_miss_pct": {
-        "v1": 9.4,
-        "v3": 9.4,
-        "combined": 18.0,
-        "hollywood": 38.2
+        "v1": 13.3,
+        "v3": 13.3,
+        "combined": 26.5,
+        "hollywood": 26.8
       },
       "big_films_note": "Backtest 2017-2025: v1 under-forecast 40 of 42 openings above $100M (median x1.76); v3 36 of 42 (x1.62).",
       "note": "Pre-registered 2026-11-23 (HYPOTHESES.md Amendment 9). Films before Nov 25 show v3 as 'retro' only."
@@ -54,21 +54,21 @@
     "amendment8": {
       "since": "2026-11-18",
       "clean": {
-        "films": 3,
+        "films": 4,
         "equal_width_hits": {
           "ours": 2,
           "hollywood": 1
         },
         "closer": {
           "ours": 2,
-          "hollywood": 1
+          "hollywood": 2
         },
         "median_miss_pct": {
-          "ours": 13.3,
-          "hollywood": 26.8,
-          "combined": 27.1
+          "ours": 21.0,
+          "hollywood": 25.9,
+          "combined": 26.8
         },
-        "gap_ratio": 0.5,
+        "gap_ratio": 0.81,
         "combined_beats_hollywood": false
       },
       "retro": {
@@ -94,16 +94,16 @@
     "amendment11": {
       "since": "2026-12-04",
       "live": {
-        "films_scored": 0,
+        "films_scored": 1,
         "mean_rps": {
-          "ours": null,
-          "v3": null,
-          "market": null
+          "ours": 0.181,
+          "v3": 0.181,
+          "market": 0.116
         },
-        "paper_positions": 0,
-        "paper_pnl": 0,
-        "paper_largest_win": null,
-        "paper_pnl_without_largest_win": null
+        "paper_positions": 1,
+        "paper_pnl": 103.57,
+        "paper_largest_win": 103.57,
+        "paper_pnl_without_largest_win": 0.0
       },
       "retro": {
         "films_scored": 6,
@@ -1029,7 +1029,27 @@
         "forecast_m": 10.2,
         "basis": "locked"
       },
-      "status": "awaiting_results",
+      "actual": {
+        "m": 7.5,
+        "theaters": 3025,
+        "status": "sunday_estimate",
+        "source": "Daily Beast / Rotten Tomatoes",
+        "url": "https://www.thedailybeast.com/hunger-games-dominates-as-violent-night-2-flops",
+        "as_of": "2026-12-07"
+      },
+      "grade": {
+        "our_miss_pct": 28.6,
+        "hollywood_miss_pct": 25.0,
+        "in_our_range": true,
+        "in_hollywood_range": false,
+        "in_our_matched_range": false,
+        "closer": "hollywood",
+        "provisional": false,
+        "v2_miss_pct": 28.6,
+        "combined_miss_pct": 26.5,
+        "v3_miss_pct": 28.6
+      },
+      "status": "graded",
       "side_case": false,
       "market": {
         "available": true,
@@ -1065,6 +1085,96 @@
           {
             "label": "16m+",
             "p": 0.003
+          }
+        ],
+        "tradable_for_ledger": true
+      }
+    },
+    {
+      "title": "Avengers: Doomsday",
+      "release_date": "2026-12-18",
+      "checkpoint": "T-28",
+      "kind": "draft",
+      "status": "upcoming",
+      "ours": {
+        "forecast_m": 208.9,
+        "low_m": 63.8,
+        "high_m": 626.6,
+        "model": "ridge (attention window incomplete)"
+      },
+      "market": {
+        "available": true,
+        "source": "Polymarket",
+        "snapshot_utc": "20261201T024208Z",
+        "volume": 295537,
+        "implied_mid_m": 433.3,
+        "brackets": [
+          {
+            "label": "<260m",
+            "p": 0.004
+          },
+          {
+            "label": "260m-300m",
+            "p": 0.013
+          },
+          {
+            "label": "300m-340m",
+            "p": 0.024
+          },
+          {
+            "label": "340m-360m",
+            "p": 0.049
+          },
+          {
+            "label": "360m-400m",
+            "p": 0.13
+          },
+          {
+            "label": "400m+",
+            "p": 0.779
+          }
+        ],
+        "tradable_for_ledger": true
+      }
+    },
+    {
+      "title": "Dune: Part Three",
+      "release_date": "2026-12-18",
+      "checkpoint": "T-28",
+      "kind": "draft",
+      "status": "upcoming",
+      "ours": {
+        "forecast_m": 85.0,
+        "low_m": 26.0,
+        "high_m": 254.9,
+        "model": "ridge (attention window incomplete)"
+      },
+      "market": {
+        "available": true,
+        "source": "Polymarket",
+        "snapshot_utc": "20261201T024208Z",
+        "volume": 28076,
+        "implied_mid_m": 100.1,
+        "brackets": [
+          {
+            "label": "<70m",
+            "p": 0.054
+          },
+          {
+            "label": "70m-90m",
+            "p": 0.258
+          },
+          {
+            "label": "90m-110m",
+            "p": 0.354
+          },
+          {
+            "label": "110m-130m",
+            "p": 0.273
+          },
+          {
+            "label": "130m+",
+            "p": 0.061
           }
         ],
         "tradable_for_ledger": true
