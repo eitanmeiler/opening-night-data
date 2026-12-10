@@ -1,7 +1,7 @@
 {
   "project": "Opening Night: what predicts a box office opening now?",
   "author": "Eitan Meiler",
-  "updated_utc": "2026-12-07T15:10:22Z",
+  "updated_utc": "2026-12-10T18:19:51Z",
   "how_to_read": {
     "ours": "Model forecast of the US opening weekend (Fri-Sun incl. previews), locked in before release. The 80% range should contain about 8 of every 10 actual openings.",
     "hollywood": "Boxoffice Pro's last published pre-release forecast range; its midpoint is used for scoring.",
@@ -21,7 +21,7 @@
     "films_graded": 12,
     "films_graded_final": 12,
     "our_median_miss_pct": 19.1,
-    "hollywood_median_miss_pct": 25.9,
+    "hollywood_median_miss_pct": 25.6,
     "in_our_80pct_range": 9,
     "head_to_head": {
       "ours": 6,
@@ -45,7 +45,7 @@
       "median_miss_pct": {
         "v1": 13.3,
         "v3": 13.3,
-        "combined": 26.5,
+        "combined": 25.9,
         "hollywood": 26.8
       },
       "big_films_note": "Backtest 2017-2025: v1 under-forecast 40 of 42 openings above $100M (median x1.76); v3 36 of 42 (x1.62).",
@@ -64,11 +64,11 @@
           "hollywood": 2
         },
         "median_miss_pct": {
-          "ours": 21.0,
-          "hollywood": 25.9,
-          "combined": 26.8
+          "ours": 20.6,
+          "hollywood": 25.6,
+          "combined": 26.5
         },
-        "gap_ratio": 0.81,
+        "gap_ratio": 0.8,
         "combined_beats_hollywood": false
       },
       "retro": {
@@ -1030,24 +1030,24 @@
         "basis": "locked"
       },
       "actual": {
-        "m": 7.5,
+        "m": 7.558,
         "theaters": 3025,
-        "status": "sunday_estimate",
-        "source": "Daily Beast / Rotten Tomatoes",
-        "url": "https://www.thedailybeast.com/hunger-games-dominates-as-violent-night-2-flops",
-        "as_of": "2026-12-07"
+        "status": "bom_actual",
+        "source": "Box Office Mojo (actuals)",
+        "url": "https://www.boxofficemojo.com/weekend/2026W49/",
+        "as_of": "2026-12-10"
       },
       "grade": {
-        "our_miss_pct": 28.6,
-        "hollywood_miss_pct": 25.0,
+        "our_miss_pct": 28.0,
+        "hollywood_miss_pct": 24.4,
         "in_our_range": true,
         "in_hollywood_range": false,
         "in_our_matched_range": false,
         "closer": "hollywood",
         "provisional": false,
-        "v2_miss_pct": 28.6,
-        "combined_miss_pct": 26.5,
-        "v3_miss_pct": 28.6
+        "v2_miss_pct": 28.0,
+        "combined_miss_pct": 25.9,
+        "v3_miss_pct": 28.0
       },
       "status": "graded",
       "side_case": false,
@@ -1091,16 +1091,122 @@
       }
     },
     {
+      "title": "Bedford Park",
+      "release_date": "2026-12-11",
+      "checkpoint": "T-28",
+      "kind": "draft",
+      "status": "upcoming",
+      "ours": {
+        "forecast_m": 1.6,
+        "low_m": 0.5,
+        "high_m": 4.9,
+        "model": "ridge (attention window incomplete)"
+      }
+    },
+    {
+      "title": "Clarissa",
+      "release_date": "2026-12-11",
+      "checkpoint": "T-28",
+      "kind": "draft",
+      "status": "upcoming",
+      "ours": {
+        "forecast_m": 2.6,
+        "low_m": 0.8,
+        "high_m": 7.7,
+        "model": "ridge (attention window incomplete)"
+      }
+    },
+    {
+      "title": "Killing Castro",
+      "release_date": "2026-12-11",
+      "checkpoint": "T-28",
+      "kind": "draft",
+      "status": "upcoming",
+      "ours": {
+        "forecast_m": 3.1,
+        "low_m": 0.9,
+        "high_m": 9.3,
+        "model": "ridge (attention window incomplete)"
+      }
+    },
+    {
+      "title": "The Debut",
+      "release_date": "2026-12-11",
+      "checkpoint": "T-28",
+      "kind": "draft",
+      "status": "upcoming",
+      "ours": {
+        "forecast_m": 2.2,
+        "low_m": 0.9,
+        "high_m": 5.1,
+        "model": "catboost_att"
+      }
+    },
+    {
+      "title": "Zero A. D.: The Birth of Christ",
+      "release_date": "2026-12-11",
+      "checkpoint": "T-28",
+      "locked_at_utc": "2026-12-10T17:38:40Z",
+      "kind": "locked",
+      "git_commit": "4247a5a",
+      "ours": {
+        "forecast_m": 2.0,
+        "low_m": 0.6,
+        "high_m": 6.1,
+        "model": "ridge (attention window incomplete)",
+        "matched": {
+          "low_m": 1.6,
+          "high_m": 2.4,
+          "width_ratio": 1.5
+        },
+        "days_before": 1
+      },
+      "hollywood": {
+        "source": "Boxoffice Pro",
+        "published": "2026-12",
+        "low_m": 8.0,
+        "high_m": 12.0,
+        "mid_m": 10.0,
+        "url": "https://www.boxofficepro.com/weekend-preview-hunger-games-angling-for-fourth-straight-win/",
+        "note": "Weekend preview $8-12M (long-range $10-15M); date approx; recorded pre-release 2026-12-10 via search snippet. Box Office Watch ~$9-12M",
+        "days_before": null
+      },
+      "v2": {
+        "forecast_m": 2.0,
+        "low_m": 0.6,
+        "high_m": 6.1,
+        "adjusted": false,
+        "basis": "locked"
+      },
+      "v3": {
+        "forecast_m": 2.0,
+        "low_m": 0.6,
+        "high_m": 6.1,
+        "factor": 1.0,
+        "basis": "locked"
+      },
+      "combined": {
+        "forecast_m": 4.5,
+        "basis": "locked"
+      },
+      "status": "awaiting_results",
+      "side_case": false,
+      "market": {
+        "available": false,
+        "snapshot_utc": "20261210T173835Z"
+      }
+    },
+    {
       "title": "Avengers: Doomsday",
       "release_date": "2026-12-18",
       "checkpoint": "T-28",
       "kind": "draft",
       "status": "upcoming",
       "ours": {
-        "forecast_m": 208.9,
-        "low_m": 63.8,
-        "high_m": 626.6,
-        "model": "ridge (attention window incomplete)"
+        "forecast_m": 134.5,
+        "low_m": 52.2,
+        "high_m": 314.1,
+        "model": "catboost_att"
       },
       "market": {
         "available": true,
@@ -1144,10 +1250,10 @@
       "kind": "draft",
       "status": "upcoming",
       "ours": {
-        "forecast_m": 85.0,
-        "low_m": 26.0,
-        "high_m": 254.9,
-        "model": "ridge (attention window incomplete)"
+        "forecast_m": 61.5,
+        "low_m": 23.9,
+        "high_m": 143.7,
+        "model": "catboost_att"
       },
       "market": {
         "available": true,
@@ -1178,6 +1284,23 @@
           }
         ],
         "tradable_for_ledger": true
+      }
+    },
+    {
+      "title": "The Angry Birds Movie 3",
+      "release_date": "2026-12-23",
+      "checkpoint": "T-28",
+      "kind": "draft",
+      "status": "upcoming",
+      "ours": {
+        "forecast_m": 18.2,
+        "low_m": 5.6,
+        "high_m": 54.5,
+        "model": "ridge (attention window incomplete)"
+      },
+      "market": {
+        "available": false,
+        "snapshot_utc": "20261201T024208Z"
       }
     }
   ]
