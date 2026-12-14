@@ -1,7 +1,7 @@
 {
   "project": "Opening Night: what predicts a box office opening now?",
   "author": "Eitan Meiler",
-  "updated_utc": "2026-12-10T18:19:51Z",
+  "updated_utc": "2026-12-14T17:36:23Z",
   "how_to_read": {
     "ours": "Model forecast of the US opening weekend (Fri-Sun incl. previews), locked in before release. The 80% range should contain about 8 of every 10 actual openings.",
     "hollywood": "Boxoffice Pro's last published pre-release forecast range; its midpoint is used for scoring.",
@@ -18,35 +18,35 @@
     "retro": "Computed after release for illustration; not part of the Amendment 7 test, which starts with the Nov 11 openings."
   },
   "summary": {
-    "films_graded": 12,
-    "films_graded_final": 12,
-    "our_median_miss_pct": 19.1,
-    "hollywood_median_miss_pct": 25.6,
+    "films_graded": 13,
+    "films_graded_final": 13,
+    "our_median_miss_pct": 23.5,
+    "hollywood_median_miss_pct": 26.8,
     "in_our_80pct_range": 9,
     "head_to_head": {
       "ours": 6,
-      "hollywood": 6,
+      "hollywood": 7,
       "tie": 0
     },
     "amendment7": {
       "since": "2026-11-11",
-      "films": 7,
+      "films": 8,
       "median_miss_pct": {
-        "v1": 23.5,
-        "v2": 23.5,
-        "combined": 27.1,
-        "hollywood": 26.8
+        "v1": 25.8,
+        "v2": 25.8,
+        "combined": 28.2,
+        "hollywood": 31.0
       },
       "note": "Pre-registered 2026-11-08 (HYPOTHESES.md Amendment 7). Films before this date show v2/Combined as 'retro' only."
     },
     "amendment9": {
       "since": "2026-11-25",
-      "films": 3,
+      "films": 4,
       "median_miss_pct": {
-        "v1": 13.3,
-        "v3": 13.3,
-        "combined": 25.9,
-        "hollywood": 26.8
+        "v1": 20.6,
+        "v3": 20.6,
+        "combined": 26.5,
+        "hollywood": 33.5
       },
       "big_films_note": "Backtest 2017-2025: v1 under-forecast 40 of 42 openings above $100M (median x1.76); v3 36 of 42 (x1.62).",
       "note": "Pre-registered 2026-11-23 (HYPOTHESES.md Amendment 9). Films before Nov 25 show v3 as 'retro' only."
@@ -54,21 +54,21 @@
     "amendment8": {
       "since": "2026-11-18",
       "clean": {
-        "films": 4,
+        "films": 5,
         "equal_width_hits": {
           "ours": 2,
           "hollywood": 1
         },
         "closer": {
           "ours": 2,
-          "hollywood": 2
+          "hollywood": 3
         },
         "median_miss_pct": {
-          "ours": 20.6,
-          "hollywood": 25.6,
-          "combined": 26.5
+          "ours": 28.0,
+          "hollywood": 26.8,
+          "combined": 27.1
         },
-        "gap_ratio": 0.8,
+        "gap_ratio": 1.04,
         "combined_beats_hollywood": false
       },
       "retro": {
@@ -1091,58 +1091,6 @@
       }
     },
     {
-      "title": "Bedford Park",
-      "release_date": "2026-12-11",
-      "checkpoint": "T-28",
-      "kind": "draft",
-      "status": "upcoming",
-      "ours": {
-        "forecast_m": 1.6,
-        "low_m": 0.5,
-        "high_m": 4.9,
-        "model": "ridge (attention window incomplete)"
-      }
-    },
-    {
-      "title": "Clarissa",
-      "release_date": "2026-12-11",
-      "checkpoint": "T-28",
-      "kind": "draft",
-      "status": "upcoming",
-      "ours": {
-        "forecast_m": 2.6,
-        "low_m": 0.8,
-        "high_m": 7.7,
-        "model": "ridge (attention window incomplete)"
-      }
-    },
-    {
-      "title": "Killing Castro",
-      "release_date": "2026-12-11",
-      "checkpoint": "T-28",
-      "kind": "draft",
-      "status": "upcoming",
-      "ours": {
-        "forecast_m": 3.1,
-        "low_m": 0.9,
-        "high_m": 9.3,
-        "model": "ridge (attention window incomplete)"
-      }
-    },
-    {
-      "title": "The Debut",
-      "release_date": "2026-12-11",
-      "checkpoint": "T-28",
-      "kind": "draft",
-      "status": "upcoming",
-      "ours": {
-        "forecast_m": 2.2,
-        "low_m": 0.9,
-        "high_m": 5.1,
-        "model": "catboost_att"
-      }
-    },
-    {
       "title": "Zero A. D.: The Birth of Christ",
       "release_date": "2026-12-11",
       "checkpoint": "T-28",
@@ -1189,7 +1137,27 @@
         "forecast_m": 4.5,
         "basis": "locked"
       },
-      "status": "awaiting_results",
+      "actual": {
+        "m": 14.024,
+        "theaters": 3355,
+        "status": "sunday_estimate",
+        "source": "The Numbers / Boxoffice Pro (studio Sunday estimate)",
+        "url": "https://www.the-numbers.com/movie/Zero-A-D-The-Birth-of-Christ-(2026)",
+        "as_of": "2026-12-14"
+      },
+      "grade": {
+        "our_miss_pct": 601.2,
+        "hollywood_miss_pct": 40.2,
+        "in_our_range": false,
+        "in_hollywood_range": false,
+        "in_our_matched_range": false,
+        "closer": "hollywood",
+        "provisional": false,
+        "v2_miss_pct": 601.2,
+        "combined_miss_pct": 211.6,
+        "v3_miss_pct": 601.2
+      },
+      "status": "graded",
       "side_case": false,
       "market": {
         "available": false,
@@ -1296,6 +1264,79 @@
         "forecast_m": 18.2,
         "low_m": 5.6,
         "high_m": 54.5,
+        "model": "ridge (attention window incomplete)"
+      },
+      "market": {
+        "available": false,
+        "snapshot_utc": "20261201T024208Z"
+      }
+    },
+    {
+      "title": "Artificial",
+      "release_date": "2026-12-25",
+      "checkpoint": "T-28",
+      "kind": "draft",
+      "status": "upcoming",
+      "ours": {
+        "forecast_m": 3.4,
+        "low_m": 1.0,
+        "high_m": 10.2,
+        "model": "ridge (attention window incomplete)"
+      }
+    },
+    {
+      "title": "Beneath the Blue Suburban Skies",
+      "release_date": "2026-12-25",
+      "checkpoint": "T-28",
+      "kind": "draft",
+      "status": "upcoming",
+      "ours": {
+        "forecast_m": 0.9,
+        "low_m": 0.3,
+        "high_m": 2.7,
+        "model": "ridge (attention window incomplete)"
+      }
+    },
+    {
+      "title": "Jumanji: Open World",
+      "release_date": "2026-12-25",
+      "checkpoint": "T-28",
+      "kind": "draft",
+      "status": "upcoming",
+      "ours": {
+        "forecast_m": 24.9,
+        "low_m": 7.6,
+        "high_m": 74.6,
+        "model": "ridge (attention window incomplete)"
+      },
+      "market": {
+        "available": false,
+        "snapshot_utc": "20261201T024208Z"
+      }
+    },
+    {
+      "title": "Mr. Irrelevant",
+      "release_date": "2026-12-25",
+      "checkpoint": "T-28",
+      "kind": "draft",
+      "status": "upcoming",
+      "ours": {
+        "forecast_m": 8.2,
+        "low_m": 2.5,
+        "high_m": 24.7,
+        "model": "ridge (attention window incomplete)"
+      }
+    },
+    {
+      "title": "Werwulf",
+      "release_date": "2026-12-25",
+      "checkpoint": "T-28",
+      "kind": "draft",
+      "status": "upcoming",
+      "ours": {
+        "forecast_m": 5.1,
+        "low_m": 1.6,
+        "high_m": 15.3,
         "model": "ridge (attention window incomplete)"
       },
       "market": {
