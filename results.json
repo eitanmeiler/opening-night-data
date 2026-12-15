@@ -1,7 +1,7 @@
 {
   "project": "Opening Night: what predicts a box office opening now?",
   "author": "Eitan Meiler",
-  "updated_utc": "2026-12-14T17:36:23Z",
+  "updated_utc": "2026-12-15T16:46:19Z",
   "how_to_read": {
     "ours": "Model forecast of the US opening weekend (Fri-Sun incl. previews), locked in before release. The 80% range should contain about 8 of every 10 actual openings.",
     "hollywood": "Boxoffice Pro's last published pre-release forecast range; its midpoint is used for scoring.",
@@ -46,7 +46,7 @@
         "v1": 20.6,
         "v3": 20.6,
         "combined": 26.5,
-        "hollywood": 33.5
+        "hollywood": 35.6
       },
       "big_films_note": "Backtest 2017-2025: v1 under-forecast 40 of 42 openings above $100M (median x1.76); v3 36 of 42 (x1.62).",
       "note": "Pre-registered 2026-11-23 (HYPOTHESES.md Amendment 9). Films before Nov 25 show v3 as 'retro' only."
@@ -171,13 +171,6 @@
         "note": "Recorded after release from Boxoffice Pro's last pre-release range (backfilled)",
         "days_before": null
       },
-      "v2": {
-        "forecast_m": 20.9,
-        "low_m": 8.1,
-        "high_m": 48.8,
-        "adjusted": false,
-        "basis": "retro"
-      },
       "v3": {
         "forecast_m": 20.9,
         "low_m": 8.1,
@@ -205,7 +198,7 @@
         "in_our_matched_range": true,
         "closer": "hollywood",
         "provisional": false,
-        "v2_miss_pct": 14.8,
+        "v2_miss_pct": null,
         "combined_miss_pct": 0.8,
         "v3_miss_pct": 14.8
       },
@@ -241,13 +234,6 @@
         "note": "Recorded after release from Boxoffice Pro's last pre-release range (backfilled)",
         "days_before": null
       },
-      "v2": {
-        "forecast_m": 9.8,
-        "low_m": 3.8,
-        "high_m": 22.9,
-        "adjusted": false,
-        "basis": "retro"
-      },
       "v3": {
         "forecast_m": 9.8,
         "low_m": 3.8,
@@ -275,7 +261,7 @@
         "in_our_matched_range": false,
         "closer": "hollywood",
         "provisional": false,
-        "v2_miss_pct": 92.6,
+        "v2_miss_pct": null,
         "combined_miss_pct": 91.9,
         "v3_miss_pct": 92.6
       },
@@ -311,13 +297,6 @@
         "note": "Recorded after release from Boxoffice Pro's last pre-release range (backfilled)",
         "days_before": 14
       },
-      "v2": {
-        "forecast_m": 10.2,
-        "low_m": 4.0,
-        "high_m": 23.8,
-        "adjusted": false,
-        "basis": "retro"
-      },
       "v3": {
         "forecast_m": 10.2,
         "low_m": 4.0,
@@ -345,7 +324,7 @@
         "in_our_matched_range": true,
         "closer": "ours",
         "provisional": false,
-        "v2_miss_pct": 14.7,
+        "v2_miss_pct": null,
         "combined_miss_pct": 30.0,
         "v3_miss_pct": 14.7
       },
@@ -381,13 +360,6 @@
         "note": "Weekend forecast; backfilled",
         "days_before": null
       },
-      "v2": {
-        "forecast_m": 18.4,
-        "low_m": 10.4,
-        "high_m": 41.8,
-        "adjusted": true,
-        "basis": "retro"
-      },
       "v3": {
         "forecast_m": 13.4,
         "low_m": 7.6,
@@ -415,7 +387,7 @@
         "in_our_matched_range": false,
         "closer": "hollywood",
         "provisional": false,
-        "v2_miss_pct": 66.5,
+        "v2_miss_pct": null,
         "combined_miss_pct": 53.1,
         "v3_miss_pct": 128.6
       },
@@ -451,13 +423,6 @@
         "note": "Weekend forecast (long-range had been $40-50M); backfilled",
         "days_before": null
       },
-      "v2": {
-        "forecast_m": 19.6,
-        "low_m": 11.1,
-        "high_m": 44.4,
-        "adjusted": false,
-        "basis": "retro"
-      },
       "v3": {
         "forecast_m": 19.6,
         "low_m": 11.1,
@@ -485,7 +450,7 @@
         "in_our_matched_range": true,
         "closer": "ours",
         "provisional": false,
-        "v2_miss_pct": 2.1,
+        "v2_miss_pct": null,
         "combined_miss_pct": 8.1,
         "v3_miss_pct": 2.1
       },
@@ -521,13 +486,6 @@
         "note": "Long-range forecast (not in the weekend top-3 preview); backfilled",
         "days_before": null
       },
-      "v2": {
-        "forecast_m": 6.2,
-        "low_m": 2.4,
-        "high_m": 14.5,
-        "adjusted": false,
-        "basis": "retro"
-      },
       "v3": {
         "forecast_m": 6.2,
         "low_m": 2.4,
@@ -555,7 +513,7 @@
         "in_our_matched_range": true,
         "closer": "ours",
         "provisional": false,
-        "v2_miss_pct": 4.7,
+        "v2_miss_pct": null,
         "combined_miss_pct": 15.6,
         "v3_miss_pct": 4.7
       },
@@ -1138,24 +1096,24 @@
         "basis": "locked"
       },
       "actual": {
-        "m": 14.024,
+        "m": 14.436,
         "theaters": 3355,
-        "status": "sunday_estimate",
-        "source": "The Numbers / Boxoffice Pro (studio Sunday estimate)",
-        "url": "https://www.the-numbers.com/movie/Zero-A-D-The-Birth-of-Christ-(2026)",
-        "as_of": "2026-12-14"
+        "status": "bom_actual",
+        "source": "Box Office Mojo (actuals)",
+        "url": "https://www.boxofficemojo.com/weekend/2026W50/",
+        "as_of": "2026-12-15"
       },
       "grade": {
-        "our_miss_pct": 601.2,
-        "hollywood_miss_pct": 40.2,
+        "our_miss_pct": 621.8,
+        "hollywood_miss_pct": 44.4,
         "in_our_range": false,
         "in_hollywood_range": false,
         "in_our_matched_range": false,
         "closer": "hollywood",
         "provisional": false,
-        "v2_miss_pct": 601.2,
-        "combined_miss_pct": 211.6,
-        "v3_miss_pct": 601.2
+        "v2_miss_pct": 621.8,
+        "combined_miss_pct": 220.8,
+        "v3_miss_pct": 621.8
       },
       "status": "graded",
       "side_case": false,
@@ -1171,9 +1129,9 @@
       "kind": "draft",
       "status": "upcoming",
       "ours": {
-        "forecast_m": 134.5,
-        "low_m": 52.2,
-        "high_m": 314.1,
+        "forecast_m": 134.9,
+        "low_m": 52.3,
+        "high_m": 315.1,
         "model": "catboost_att"
       },
       "market": {
@@ -1218,9 +1176,9 @@
       "kind": "draft",
       "status": "upcoming",
       "ours": {
-        "forecast_m": 61.5,
-        "low_m": 23.9,
-        "high_m": 143.7,
+        "forecast_m": 69.2,
+        "low_m": 26.8,
+        "high_m": 161.6,
         "model": "catboost_att"
       },
       "market": {
@@ -1261,10 +1219,10 @@
       "kind": "draft",
       "status": "upcoming",
       "ours": {
-        "forecast_m": 18.2,
-        "low_m": 5.6,
-        "high_m": 54.5,
-        "model": "ridge (attention window incomplete)"
+        "forecast_m": 16.3,
+        "low_m": 6.3,
+        "high_m": 38.0,
+        "model": "catboost_att"
       },
       "market": {
         "available": false,
@@ -1280,7 +1238,7 @@
       "ours": {
         "forecast_m": 3.4,
         "low_m": 1.0,
-        "high_m": 10.2,
+        "high_m": 10.1,
         "model": "ridge (attention window incomplete)"
       }
     },
@@ -1304,10 +1262,10 @@
       "kind": "draft",
       "status": "upcoming",
       "ours": {
-        "forecast_m": 24.9,
-        "low_m": 7.6,
-        "high_m": 74.6,
-        "model": "ridge (attention window incomplete)"
+        "forecast_m": 16.3,
+        "low_m": 6.3,
+        "high_m": 38.1,
+        "model": "catboost_att"
       },
       "market": {
         "available": false,
@@ -1321,10 +1279,10 @@
       "kind": "draft",
       "status": "upcoming",
       "ours": {
-        "forecast_m": 8.2,
-        "low_m": 2.5,
-        "high_m": 24.7,
-        "model": "ridge (attention window incomplete)"
+        "forecast_m": 7.3,
+        "low_m": 2.8,
+        "high_m": 17.0,
+        "model": "catboost_att"
       }
     },
     {
@@ -1334,10 +1292,10 @@
       "kind": "draft",
       "status": "upcoming",
       "ours": {
-        "forecast_m": 5.1,
-        "low_m": 1.6,
-        "high_m": 15.3,
-        "model": "ridge (attention window incomplete)"
+        "forecast_m": 10.7,
+        "low_m": 4.1,
+        "high_m": 24.9,
+        "model": "catboost_att"
       },
       "market": {
         "available": false,
