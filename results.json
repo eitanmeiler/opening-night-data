@@ -1,7 +1,7 @@
 {
   "project": "Opening Night: what predicts a box office opening now?",
   "author": "Eitan Meiler",
-  "updated_utc": "2026-12-16T16:56:14Z",
+  "updated_utc": "2026-12-20T16:55:54Z",
   "how_to_read": {
     "ours": "Model forecast of the US opening weekend (Fri-Sun incl. previews), locked in before release. The 80% range should contain about 8 of every 10 actual openings.",
     "hollywood": "Boxoffice Pro's last published pre-release forecast range; its midpoint is used for scoring.",
@@ -18,35 +18,35 @@
     "retro": "Computed after release for illustration; not part of the Amendment 7 test, which starts with the Nov 11 openings."
   },
   "summary": {
-    "films_graded": 13,
-    "films_graded_final": 13,
-    "our_median_miss_pct": 23.5,
-    "hollywood_median_miss_pct": 26.8,
-    "in_our_80pct_range": 9,
+    "films_graded": 15,
+    "films_graded_final": 15,
+    "our_median_miss_pct": 28.0,
+    "hollywood_median_miss_pct": 25.7,
+    "in_our_80pct_range": 10,
     "head_to_head": {
       "ours": 6,
-      "hollywood": 7,
+      "hollywood": 9,
       "tie": 0
     },
     "amendment7": {
       "since": "2026-11-11",
-      "films": 8,
+      "films": 10,
       "median_miss_pct": {
-        "v1": 25.8,
-        "v2": 25.8,
+        "v1": 28.5,
+        "v2": 28.5,
         "combined": 28.2,
-        "hollywood": 31.0
+        "hollywood": 26.2
       },
       "note": "Pre-registered 2026-11-08 (HYPOTHESES.md Amendment 7). Films before this date show v2/Combined as 'retro' only."
     },
     "amendment9": {
       "since": "2026-11-25",
-      "films": 4,
+      "films": 6,
       "median_miss_pct": {
-        "v1": 20.6,
-        "v3": 20.6,
+        "v1": 47.4,
+        "v3": 41.1,
         "combined": 26.5,
-        "hollywood": 35.6
+        "hollywood": 26.2
       },
       "big_films_note": "Backtest 2017-2025: v1 under-forecast 40 of 42 openings above $100M (median x1.76); v3 36 of 42 (x1.62).",
       "note": "Pre-registered 2026-11-23 (HYPOTHESES.md Amendment 9). Films before Nov 25 show v3 as 'retro' only."
@@ -54,21 +54,21 @@
     "amendment8": {
       "since": "2026-11-18",
       "clean": {
-        "films": 5,
+        "films": 7,
         "equal_width_hits": {
           "ours": 2,
           "hollywood": 1
         },
         "closer": {
           "ours": 2,
-          "hollywood": 3
+          "hollywood": 5
         },
         "median_miss_pct": {
-          "ours": 28.0,
-          "hollywood": 26.8,
+          "ours": 66.7,
+          "hollywood": 25.7,
           "combined": 27.1
         },
-        "gap_ratio": 1.04,
+        "gap_ratio": 2.6,
         "combined_beats_hollywood": false
       },
       "retro": {
@@ -1169,7 +1169,27 @@
         "forecast_m": 192.0,
         "basis": "locked"
       },
-      "status": "awaiting_results",
+      "actual": {
+        "m": 365.0,
+        "theaters": 4020,
+        "status": "sunday_estimate",
+        "source": "Variety (studio Sunday estimate)",
+        "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530/",
+        "as_of": "2026-12-20"
+      },
+      "grade": {
+        "our_miss_pct": 281.0,
+        "hollywood_miss_pct": 5.2,
+        "in_our_range": false,
+        "in_hollywood_range": false,
+        "in_our_matched_range": false,
+        "closer": "hollywood",
+        "provisional": false,
+        "v2_miss_pct": 281.0,
+        "combined_miss_pct": 90.1,
+        "v3_miss_pct": 221.6
+      },
+      "status": "graded",
       "side_case": false,
       "market": {
         "available": true,
@@ -1253,7 +1273,27 @@
         "forecast_m": 70.1,
         "basis": "locked"
       },
-      "status": "awaiting_results",
+      "actual": {
+        "m": 78.0,
+        "theaters": null,
+        "status": "sunday_estimate",
+        "source": "Variety (studio Sunday estimate; theaters not stated)",
+        "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530/",
+        "as_of": "2026-12-20"
+      },
+      "grade": {
+        "our_miss_pct": 66.7,
+        "hollywood_miss_pct": 25.7,
+        "in_our_range": true,
+        "in_hollywood_range": false,
+        "in_our_matched_range": false,
+        "closer": "hollywood",
+        "provisional": false,
+        "v2_miss_pct": 66.7,
+        "combined_miss_pct": 11.3,
+        "v3_miss_pct": 54.2
+      },
+      "status": "graded",
       "side_case": false,
       "market": {
         "available": true,
