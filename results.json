@@ -1,7 +1,7 @@
 {
   "project": "Opening Night: what predicts a box office opening now?",
   "author": "Eitan Meiler",
-  "updated_utc": "2026-12-20T16:55:54Z",
+  "updated_utc": "2026-12-20T17:11:05Z",
   "how_to_read": {
     "ours": "Model forecast of the US opening weekend (Fri-Sun incl. previews), locked in before release. The 80% range should contain about 8 of every 10 actual openings.",
     "hollywood": "Boxoffice Pro's last published pre-release forecast range; its midpoint is used for scoring.",
@@ -1329,18 +1329,55 @@
     {
       "title": "The Angry Birds Movie 3",
       "release_date": "2026-12-23",
-      "checkpoint": "T-28",
-      "kind": "draft",
-      "status": "upcoming",
+      "checkpoint": "T-7",
+      "locked_at_utc": "2026-12-20T17:10:38Z",
+      "kind": "locked",
+      "git_commit": "8d320b5",
       "ours": {
-        "forecast_m": 16.6,
-        "low_m": 6.4,
-        "high_m": 38.8,
-        "model": "catboost_att"
+        "forecast_m": 7.1,
+        "low_m": 4.0,
+        "high_m": 16.2,
+        "model": "catboost_att",
+        "matched": {
+          "low_m": 6.1,
+          "high_m": 8.2,
+          "width_ratio": 1.33
+        },
+        "days_before": 3
       },
+      "hollywood": {
+        "source": "Boxoffice Pro",
+        "published": "2026-12",
+        "low_m": 15.0,
+        "high_m": 20.0,
+        "mid_m": 17.5,
+        "url": "https://www.boxofficepro.com/long-range-forecast-children-of-blood-and-bone-the-beekeeper-2-river-kick-off-2027/",
+        "note": "Latest long-range table (3-day Fri-Sun of Wed opener); date approx; recorded pre-release 2026-12-20 via search snippet (page 403 to fetch). Earlier BOP: $25-35M (Dec 4), then $15-25M. Deadline: ~$20M 5-day",
+        "days_before": null
+      },
+      "v2": {
+        "forecast_m": 7.1,
+        "low_m": 4.0,
+        "high_m": 16.2,
+        "adjusted": false,
+        "basis": "locked"
+      },
+      "v3": {
+        "forecast_m": 7.1,
+        "low_m": 4.0,
+        "high_m": 16.2,
+        "factor": 1.0,
+        "basis": "locked"
+      },
+      "combined": {
+        "forecast_m": 11.1,
+        "basis": "locked"
+      },
+      "status": "awaiting_results",
+      "side_case": false,
       "market": {
         "available": false,
-        "snapshot_utc": "20261201T024208Z"
+        "snapshot_utc": "20261220T171032Z"
       }
     },
     {
@@ -1376,9 +1413,9 @@
       "kind": "draft",
       "status": "upcoming",
       "ours": {
-        "forecast_m": 17.5,
-        "low_m": 6.8,
-        "high_m": 41.0,
+        "forecast_m": 19.2,
+        "low_m": 7.4,
+        "high_m": 44.8,
         "model": "catboost_att"
       },
       "market": {
@@ -1395,7 +1432,7 @@
       "ours": {
         "forecast_m": 7.3,
         "low_m": 2.8,
-        "high_m": 17.0,
+        "high_m": 17.1,
         "model": "catboost_att"
       }
     },
@@ -1406,9 +1443,9 @@
       "kind": "draft",
       "status": "upcoming",
       "ours": {
-        "forecast_m": 10.9,
-        "low_m": 4.2,
-        "high_m": 25.5,
+        "forecast_m": 11.5,
+        "low_m": 4.5,
+        "high_m": 26.9,
         "model": "catboost_att"
       },
       "market": {
