@@ -1,7 +1,7 @@
 {
   "project": "Opening Night: what predicts a box office opening now?",
   "author": "Eitan Meiler",
-  "updated_utc": "2026-12-21T18:32:54Z",
+  "updated_utc": "2026-12-22T17:24:51Z",
   "how_to_read": {
     "ours": "Model forecast of the US opening weekend (Fri-Sun incl. previews), locked in before release. The 80% range should contain about 8 of every 10 actual openings.",
     "hollywood": "Boxoffice Pro's last published pre-release forecast range; its midpoint is used for scoring.",
@@ -1277,24 +1277,24 @@
         "basis": "locked"
       },
       "actual": {
-        "m": 365.0,
+        "m": 365.317,
         "theaters": 4020,
-        "status": "sunday_estimate",
-        "source": "Variety (studio Sunday estimate)",
-        "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530/",
-        "as_of": "2026-12-20"
+        "status": "bom_actual",
+        "source": "Box Office Mojo (actuals)",
+        "url": "https://www.boxofficemojo.com/weekend/2026W51/",
+        "as_of": "2026-12-22"
       },
       "grade": {
-        "our_miss_pct": 281.0,
-        "hollywood_miss_pct": 5.2,
+        "our_miss_pct": 281.3,
+        "hollywood_miss_pct": 5.1,
         "in_our_range": false,
         "in_hollywood_range": false,
         "in_our_matched_range": false,
         "closer": "hollywood",
         "provisional": false,
-        "v2_miss_pct": 281.0,
-        "combined_miss_pct": 90.1,
-        "v3_miss_pct": 221.6
+        "v2_miss_pct": 281.3,
+        "combined_miss_pct": 90.3,
+        "v3_miss_pct": 221.9
       },
       "status": "graded",
       "side_case": false,
@@ -1381,12 +1381,12 @@
         "basis": "locked"
       },
       "actual": {
-        "m": 78.0,
-        "theaters": null,
-        "status": "sunday_estimate",
-        "source": "Variety (studio Sunday estimate; theaters not stated)",
-        "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530/",
-        "as_of": "2026-12-20"
+        "m": 78.001,
+        "theaters": 3602,
+        "status": "bom_actual",
+        "source": "Box Office Mojo (actuals)",
+        "url": "https://www.boxofficemojo.com/weekend/2026W51/",
+        "as_of": "2026-12-22"
       },
       "grade": {
         "our_miss_pct": 66.7,
@@ -1533,14 +1533,89 @@
     {
       "title": "Mr. Irrelevant",
       "release_date": "2026-12-25",
-      "checkpoint": "T-28",
-      "kind": "draft",
-      "status": "upcoming",
+      "checkpoint": "T-7",
+      "locked_at_utc": "2026-12-22T17:24:21Z",
+      "kind": "locked",
+      "git_commit": "5c22fa0",
       "ours": {
-        "forecast_m": 7.3,
-        "low_m": 2.8,
-        "high_m": 17.1,
-        "model": "catboost_att"
+        "forecast_m": 3.9,
+        "low_m": 2.2,
+        "high_m": 8.9,
+        "model": "catboost_att",
+        "matched": {
+          "low_m": 3.2,
+          "high_m": 4.8,
+          "width_ratio": 1.5
+        },
+        "days_before": 3
+      },
+      "hollywood": {
+        "source": "Boxoffice Pro",
+        "published": "2026-12",
+        "low_m": 8.0,
+        "high_m": 12.0,
+        "mid_m": 10.0,
+        "url": "https://www.boxofficepro.com/long-range-forecast-werwulf-mr-irrelevant-vie-for-moviegoer-attention-as-avengers-doomsday-dominates-christmas-weekend/",
+        "note": "Long-range forecast (no weekend forecast found); date approx (~1 week old); recorded pre-release 2026-12-22 via search snippet. Box Office Watch: $6-11M; theater count 2,100 from https://www.the-numbers.com/movie/Mr-Irrelevant-(2026)",
+        "days_before": null
+      },
+      "v2": {
+        "forecast_m": 3.9,
+        "low_m": 2.2,
+        "high_m": 8.9,
+        "adjusted": false,
+        "basis": "locked"
+      },
+      "v3": {
+        "forecast_m": 3.9,
+        "low_m": 2.2,
+        "high_m": 8.9,
+        "factor": 1.0,
+        "basis": "locked"
+      },
+      "combined": {
+        "forecast_m": 6.2,
+        "basis": "locked"
+      },
+      "status": "awaiting_results",
+      "side_case": false,
+      "market": {
+        "available": true,
+        "source": "Polymarket",
+        "snapshot_utc": "20261222T171948Z",
+        "volume": 9526,
+        "implied_mid_m": 7.7,
+        "brackets": [
+          {
+            "label": "<4m",
+            "p": 0.053
+          },
+          {
+            "label": "4m-6m",
+            "p": 0.2
+          },
+          {
+            "label": "6m-8m",
+            "p": 0.28
+          },
+          {
+            "label": "8m-10m",
+            "p": 0.27
+          },
+          {
+            "label": "10m-12m",
+            "p": 0.069
+          },
+          {
+            "label": "12m-14m",
+            "p": 0.051
+          },
+          {
+            "label": "14m+",
+            "p": 0.078
+          }
+        ],
+        "tradable_for_ledger": false
       }
     },
     {
