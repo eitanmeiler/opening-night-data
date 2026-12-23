@@ -1,7 +1,7 @@
 {
   "project": "Opening Night: what predicts a box office opening now?",
   "author": "Eitan Meiler",
-  "updated_utc": "2026-12-22T17:24:51Z",
+  "updated_utc": "2026-12-23T18:28:30Z",
   "how_to_read": {
     "ours": "Model forecast of the US opening weekend (Fri-Sun incl. previews), locked in before release. The 80% range should contain about 8 of every 10 actual openings.",
     "hollywood": "Boxoffice Pro's last published pre-release forecast range; its midpoint is used for scoring.",
@@ -1516,18 +1516,93 @@
     {
       "title": "Jumanji: Open World",
       "release_date": "2026-12-25",
-      "checkpoint": "T-28",
-      "kind": "draft",
-      "status": "upcoming",
+      "checkpoint": "T-7",
+      "locked_at_utc": "2026-12-23T18:28:19Z",
+      "kind": "locked",
+      "git_commit": "c354507",
       "ours": {
-        "forecast_m": 19.2,
-        "low_m": 7.4,
-        "high_m": 44.8,
-        "model": "catboost_att"
+        "forecast_m": 14.7,
+        "low_m": 8.4,
+        "high_m": 33.4,
+        "model": "catboost_att",
+        "matched": {
+          "low_m": 13.6,
+          "high_m": 15.9,
+          "width_ratio": 1.17
+        },
+        "days_before": 2
       },
+      "hollywood": {
+        "source": "Boxoffice Pro",
+        "published": "2026-12",
+        "low_m": 60.0,
+        "high_m": 70.0,
+        "mid_m": 65.0,
+        "url": "https://www.boxofficepro.com/long-range-forecast-the-angry-birds-movie-3-jumanji-open-world-compete-for-family-audiences-over-christmas-weekend/",
+        "note": "Long-range forecast (no weekend forecast found); date approx; recorded pre-release 2026-12-23 via search snippet (page 403 to fetch). Deadline: $45-55M; Variety: $45-50M; THR/NRG: $45-47M; TheWrap: $45M. Theater count 3,292 from Deadline https://deadline.com/2026/12/box-office-doomsday-dune-3-jumanji-projection-1237257257/ and Variety https://variety.com/2026/film/box-office/jumanji-open-world-box-office-avengers-doomsday-dune-3-1236981714/",
+        "days_before": null
+      },
+      "v2": {
+        "forecast_m": 14.7,
+        "low_m": 8.4,
+        "high_m": 33.4,
+        "adjusted": false,
+        "basis": "locked"
+      },
+      "v3": {
+        "forecast_m": 14.7,
+        "low_m": 8.4,
+        "high_m": 33.4,
+        "factor": 1.0,
+        "basis": "locked"
+      },
+      "combined": {
+        "forecast_m": 30.9,
+        "basis": "locked"
+      },
+      "status": "awaiting_results",
+      "side_case": false,
       "market": {
-        "available": false,
-        "snapshot_utc": "20261201T024208Z"
+        "available": true,
+        "source": "Polymarket",
+        "snapshot_utc": "20261223T182608Z",
+        "volume": 22157,
+        "implied_mid_m": 59.2,
+        "brackets": [
+          {
+            "label": "<35m",
+            "p": 0.005
+          },
+          {
+            "label": "35m-40m",
+            "p": 0.04
+          },
+          {
+            "label": "40m-45m",
+            "p": 0.079
+          },
+          {
+            "label": "45m-50m",
+            "p": 0.149
+          },
+          {
+            "label": "50m-55m",
+            "p": 0.142
+          },
+          {
+            "label": "55m-60m",
+            "p": 0.1
+          },
+          {
+            "label": "60m-65m",
+            "p": 0.186
+          },
+          {
+            "label": "65m+",
+            "p": 0.298
+          }
+        ],
+        "tradable_for_ledger": true
       }
     },
     {
@@ -1621,18 +1696,89 @@
     {
       "title": "Werwulf",
       "release_date": "2026-12-25",
-      "checkpoint": "T-28",
-      "kind": "draft",
-      "status": "upcoming",
+      "checkpoint": "T-7",
+      "locked_at_utc": "2026-12-23T18:28:19Z",
+      "kind": "locked",
+      "git_commit": "c354507",
       "ours": {
-        "forecast_m": 11.5,
-        "low_m": 4.5,
-        "high_m": 26.9,
-        "model": "catboost_att"
+        "forecast_m": 7.0,
+        "low_m": 4.0,
+        "high_m": 15.8,
+        "model": "catboost_att",
+        "matched": {
+          "low_m": 5.9,
+          "high_m": 8.3,
+          "width_ratio": 1.42
+        },
+        "days_before": 2
       },
+      "hollywood": {
+        "source": "Boxoffice Pro",
+        "published": "2026-12",
+        "low_m": 12.0,
+        "high_m": 17.0,
+        "mid_m": 14.5,
+        "url": "https://www.boxofficepro.com/long-range-forecast-werwulf-mr-irrelevant-vie-for-moviegoer-attention-as-avengers-doomsday-dominates-christmas-weekend/",
+        "note": "Long-range forecast (no weekend forecast found); date approx; recorded pre-release 2026-12-23 via search snippet (page 403 to fetch). Deadline: $17M+; TheWrap: $20M. Theater count 2,636 from Deadline https://deadline.com/2026/12/box-office-doomsday-dune-3-jumanji-projection-1237257257/",
+        "days_before": null
+      },
+      "v2": {
+        "forecast_m": 7.0,
+        "low_m": 4.0,
+        "high_m": 15.8,
+        "adjusted": false,
+        "basis": "locked"
+      },
+      "v3": {
+        "forecast_m": 7.0,
+        "low_m": 4.0,
+        "high_m": 15.8,
+        "factor": 1.0,
+        "basis": "locked"
+      },
+      "combined": {
+        "forecast_m": 10.1,
+        "basis": "locked"
+      },
+      "status": "awaiting_results",
+      "side_case": false,
       "market": {
-        "available": false,
-        "snapshot_utc": "20261201T024208Z"
+        "available": true,
+        "source": "Polymarket",
+        "snapshot_utc": "20261223T182608Z",
+        "volume": 18150,
+        "implied_mid_m": 20.9,
+        "brackets": [
+          {
+            "label": "<12m",
+            "p": 0.018
+          },
+          {
+            "label": "12m-16m",
+            "p": 0.045
+          },
+          {
+            "label": "16m-20m",
+            "p": 0.378
+          },
+          {
+            "label": "20m-24m",
+            "p": 0.235
+          },
+          {
+            "label": "24m-28m",
+            "p": 0.143
+          },
+          {
+            "label": "28m-32m",
+            "p": 0.141
+          },
+          {
+            "label": "32m+",
+            "p": 0.04
+          }
+        ],
+        "tradable_for_ledger": true
       }
     }
   ]
